@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Readings</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Cinzel Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Prose Styling -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/typography@0.5.9/dist/typography.min.css">
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+    }
+    .font-cinzel {
+      font-family: 'Cinzel', serif;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-white text-gray-900">
+
+  <div class="max-w-4xl mx-auto px-4 py-12">
+
+    <!-- Heading -->
+    <h1 class="text-4xl font-cinzel font-bold mb-2">Card Readings</h1>
+
+    <!-- Description -->
+    <p class="text-gray-600 mb-2">
+      Explore the tarot reading services Karla offers. Each session is a personalized experience tailored to your questions.
+    </p>
+
+    <p class="text-xs text-gray-500 mb-10">All prices in GBP (£) — United Kingdom</p>
+
+    <!-- READINGS LIST -->
+    <div class="space-y-8">
+
+      <!-- Example Reading Card (Duplicate this block for each reading) -->
+      <div class="border rounded-xl shadow-sm overflow-hidden">
+
+        <!-- Card Header -->
+        <div class="p-6">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+
+            <div>
+              <h2 class="text-2xl font-cinzel">Sample Reading Title</h2>
+              <p class="text-gray-600 mt-1">A short summary of this reading goes here.</p>
+            </div>
+
+            <div class="flex flex-col items-end gap-1 flex-shrink-0">
+              <span class="text-2xl font-semibold text-amber-400">£25</span>
+              <span class="flex items-center gap-1 text-sm text-gray-500">
+                <svg width="14" height="14" fill="currentColor"><circle cx="7" cy="7" r="6"/></svg>
+                30 minutes
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="p-6 border-t">
+
+          <!-- Tags -->
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm">Love</span>
+            <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm">Career</span>
+          </div>
+
+          <!-- Content -->
+          <div class="prose prose-sm max-w-none">
+            <p>This is where the full reading description goes. You can include paragraphs, lists, bold text, and more.</p>
+          </div>
+
+          <!-- Book Button -->
+          <div class="mt-6 pt-6 border-t">
+            <a href="/book"
+               class="inline-flex items-center gap-2 px-6 py-2.5 bg-purple-600 hover:bg-purple-500 text-white rounded-lg text-sm font-medium transition-colors">
+              <svg width="16" height="16" fill="currentColor"><circle cx="8" cy="8" r="7"/></svg>
+              Book This Reading
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- END OF ONE READING CARD -->
+
+    </div>
+  </div>
+
+</body>
+</html>
+
