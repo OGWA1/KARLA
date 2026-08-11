@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tarot Readings</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Cinzel Font -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Typography -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/typography@0.5.9/dist/typography.min.css">
+
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    background: radial-gradient(circle at top, #2b0f3f, #0d0217);
+    color: #f5f3ff;
+    overflow-x: hidden;
+  }
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+
+  /* Glow card animation */
+  .reading-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    transition: all .3s ease;
+  }
+  .reading-card:hover {
+    border-color: gold;
+    box-shadow: 0 0 25px rgba(255,215,0,0.4);
+    transform: translateY(-4px);
+  }
+
+  /* Sparkles */
+  .sparkle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: gold;
+    border-radius: 50%;
+    animation: float 6s infinite ease-in-out;
+    opacity: 0.7;
+  }
+  @keyframes float {
+    0% { transform: translateY(0) translateX(0); opacity: .7; }
+    50% { transform: translateY(-40px) translateX(20px); opacity: 1; }
+    100% { transform: translateY(0) translateX(0); opacity: .7; }
+  }
+
+  /* Button pulse */
+  .book-btn {
+    animation: pulse 2.5s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0px rgba(255,215,0,0.4); }
+    50% { box-shadow: 0 0 15px rgba(255,215,0,0.7); }
+    100% { box-shadow: 0 0 0px rgba(255,215,0,0.4); }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Sparkles -->
+<div class="sparkle" style="top:20%; left:10%; animation-delay:0s;"></div>
+<div class="sparkle" style="top:40%; left:80%; animation-delay:1s;"></div>
+<div class="sparkle" style="top:70%; left:30%; animation-delay:2s;"></div>
+<div class="sparkle" style="top:85%; left:60%; animation-delay:3s;"></div>
+
+<div class="max-w-4xl mx-auto px-6 py-16">
+
+  <h1 class="text-5xl font-cinzel font-bold text-center mb-4 text-amber-300">
+    Tarot Readings
+  </h1>
+
+  <p class="text-center text-gray-300 mb-10">
+    Explore Karla’s spiritual services — each session crafted with intuition, care, and ancient wisdom.
+  </p>
+
+  <p class="text-center text-xs text-gray-400 mb-16">
+    All prices in GBP (£) unless stated otherwise.
+  </p>
+
+  <div class="space-y-12">
+
+    <!-- READING TEMPLATE START -->
+    
+    <!-- Advice with Bath -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Advice with Bath</h2>
+      <p class="text-gray-300 mb-4">Receive personalized spiritual guidance paired with a custom ritual bath prescription for healing and renewal.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">£55</span>
+        <span class="text-gray-300">50 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">bath</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">healing</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">ritual</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">advice</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>The Advice with Bath session combines Karla's intuitive spiritual guidance with the ancient practice of ritual bathing...</p>
+        <h3>What This Session Includes</h3>
+        <ul>
+          <li><strong>Spiritual Consultation</strong> – A deep conversation about your current situation</li>
+          <li><strong>Intuitive Reading</strong> – Karla taps into your energy</li>
+          <li><strong>Custom Bath Prescription</strong> – Personalized ritual bath recipe</li>
+          <li><strong>Step-by-Step Instructions</strong></li>
+          <li><strong>Prayers and Affirmations</strong></li>
+        </ul>
+        <h3>Benefits of Ritual Baths</h3>
+        <ul>
+          <li>Cleanse and purify your aura</li>
+          <li>Attract love, prosperity, or protection</li>
+          <li>Release emotional pain</li>
+        </ul>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+    <!-- Card Reading -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Card Reading</h2>
+      <p class="text-gray-300 mb-4">A comprehensive card reading that dives deep into your question with rich, layered insight.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">£65</span>
+        <span class="text-gray-300">60 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">in-depth</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">life-path</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">comprehensive</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>A personalized card reading that offers a panoramic view of your situation...</p>
+        <ol>
+          <li><strong>The Present</strong></li>
+          <li><strong>The Challenge</strong></li>
+          <li><strong>The Foundation</strong></li>
+          <li><strong>The Recent Past</strong></li>
+          <li><strong>The Crown</strong></li>
+          <li><strong>The Near Future</strong></li>
+          <li><strong>Your Attitude</strong></li>
+          <li><strong>External Influences</strong></li>
+          <li><strong>Hopes and Fears</strong></li>
+          <li><strong>The Outcome</strong></li>
+        </ol>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+    <!-- Celtic Cross -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Celtic Cross</h2>
+      <p class="text-gray-300 mb-4">A comprehensive 10-card reading that dives deep into your question with rich, layered insight.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">$85</span>
+        <span class="text-gray-300">60 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">in-depth</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">life-path</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">comprehensive</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>The Celtic Cross is the most well-known and detailed tarot spread...</p>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+    <!-- Cleansing Rituals -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Cleansing Rituals</h2>
+      <p class="text-gray-300 mb-4">Purify your energy and remove negative influences with a guided spiritual cleansing ritual.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">£45</span>
+        <span class="text-gray-300">45 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">cleansing</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">spiritual</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">energy</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>A cleansing ritual is a powerful spiritual practice designed to clear away negative energy...</p>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+    <!-- Love & Relationships -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Love & Relationships</h2>
+      <p class="text-gray-300 mb-4">Explore the dynamics of your romantic life and uncover the energies guiding your heart.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">£50</span>
+        <span class="text-gray-300">45 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">love</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">relationships</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">romance</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>The Love & Relationships reading is specially designed to illuminate the romantic aspects of your life...</p>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+    <!-- Three-Card Spread -->
+    <div class="reading-card rounded-xl p-8">
+      <h2 class="text-3xl font-cinzel text-amber-200 mb-2">Three-Card Spread</h2>
+      <p class="text-gray-300 mb-4">Past, present, and future — gain clarity on your life's journey with this classic reading.</p>
+
+      <div class="flex justify-between mb-6">
+        <span class="text-2xl text-amber-400 font-semibold">£35</span>
+        <span class="text-gray-300">30 minutes</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">beginner-friendly</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">clarity</span>
+        <span class="px-3 py-1 bg-purple-900/40 border border-purple-500 rounded-full text-sm">guidance</span>
+      </div>
+
+      <div class="prose prose-invert prose-sm max-w-none">
+        <p>The Three-Card Spread is one of the most versatile and popular tarot readings...</p>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-700">
+        <a href="/book" class="book-btn inline-block px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-medium">
+          Book This Reading
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
